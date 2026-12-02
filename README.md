@@ -1,4 +1,4 @@
-# Nidhin Raju & Linta Mariyam Abraham — Betrothal & Wedding Invitation
+# Linta Mariyam Abraham & Nidhin Raju — Betrothal & Wedding Invitation
 
 Static website (no build step). Open `index.html`, or upload this whole folder to any static host
 (Netlify, Vercel, GitHub Pages, Cloudflare Pages).

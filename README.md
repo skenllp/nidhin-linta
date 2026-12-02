@@ -5,10 +5,6 @@ Static website (no build step). Open `index.html`, or upload this whole folder t
 
 Files: `index.html`, `hero-bg.jpg`, `og-image.png`, `music.mp3`.
 
-## Before sharing on WhatsApp
-Once hosted, change `og:image` / `twitter:image` in `index.html` from `og-image.png` to the full URL,
-e.g. `https://your-domain.com/og-image.png`, and add `<meta property="og:url" content="https://your-domain.com/">`.
-
 ## Easy edits
 - Countdown target: search `COUNTDOWN` in `index.html` (currently 2027-01-11T17:00:00+05:30).
 - Betrothal & Mylanchi time: not provided, so none is shown. Add it to the event card and timeline when known.
